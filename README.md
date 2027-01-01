@@ -64,9 +64,38 @@ Every product across Generations **1 to 19** follows a strict 8-part naming rule
 
 `[Company] + [Brand] + [Mark] + [Gen] + [Gen Val] + [Model] + [Tier] + [Nouns]`
 
-### Tiers & Model Revisions
-* **Tiers:** `P` (Prototype), `D` (Development), `B` (Basic), `A` (Advanced), `S1` (Super 1), `S2` (Super 2), `S3` (Super 3 / Master), `X` (MONSTER)
+### Model Numbers & Tiers
 * **Model Numbers:** `000` (First Release), `100` (Small Patch), `300` (Updated), `600` (Very Updated), `900` (New Level), `999` (Mastered)
-* **Physical Size Scale:** `PICO` (XXXXS), `NANO` (XXXS), `MICRO` (XXS), `MILLI` (XS), `BIT` (S), `KILO` (M), `MEGA` (L), `GIGA` (XL), `TERA` (XXL), `PETA` (XXXL), `EXA` (XXXXL)
+* **Tier Codes:** `P` (Prototype), `D` (Development), `B` (Basic), `A` (Advanced), `S1` (Super 1), `S2` (Super 2), `S3` (Super 3), `X` (Monster)
+
+### Official Nouns (Always Applied)
+Every product includes its corresponding **Tier Noun** and **Size Noun** (plus a **Cooling Noun** for Artic Ice coolers):
+
+* **Tier Nouns (Ranked Lowest to Highest):**
+  1. `PROTO` (`P`) — Prototype
+  2. `DEV` (`D`) — Development
+  3. `BASIC` (`B`) — Standard Entry
+  4. `ADVANCED` (`A`) — Enhanced
+  5. `SUPER 1` (`S1`) — Performance Boost
+  6. `SUPER 2` (`S2`) — High-Tier Performance
+  7. `MASTER` (`S3`) — Flagship Tuning
+  8. `MONSTER` (`X`) — Absolute Peak Hardware
+* **Size Nouns (Applied to Every Part — Smallest to Largest):**
+  1. `PICO` (`XXXXS`)
+  2. `NANO` (`XXXS`)
+  3. `MICRO` (`XXS`)
+  4. `MILLI` (`XS`)
+  5. `BIT` (`S`)
+  6. `KILO` (`M`)
+  7. `MEGA` (`L`)
+  8. `GIGA` (`XL`)
+  9. `TERA` (`XXL`)
+  10. `PETA` (`XXXL`)
+  11. `EXA` (`XXXXL`)
+* **Cooling Nouns (Artic Ice Coolers Only — Ranked Lowest to Highest):**
+  1. `ARTIC` — Tier 1 (Standard / Self-Cooling)
+  2. `FROST` — Tier 2 (Enhanced Cooling)
+  3. `CHILL` — Tier 3 (High-Performance Cold)
+  4. `ICE` — Tier 4 (Extreme / Maximum Cold)
 
 **Example:** `Onyx Interactive Inc GForza Rogzen 19 19999 X MONSTER TERA`
